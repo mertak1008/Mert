@@ -1,11 +1,14 @@
 
 # Merhaba, ben Mert
 
-Şuanda Oyun modlama, performans optimizasyonu ve küçük yazılım araçları üzerine çalışıyorum ileride ki hedefim otomotiv sektöründe kendimi geliştirmek
-
+Şuanda AI Oyun modlama, performans optimizasyonu ve küçük yazılım araçları üzerine çalışıyorum. ileride ki hedefim otomotiv sektöründe kendimi geliştirmek
+/TR
 ## Üzerinde Çalıştığım Alanlar
-- Oyun modlama (Lua / SuperBLT / Modmanager Tipi)
-- Performans ve FPS optimizasyonu
-- Python ile otomasyon ve test scriptleri
--  Git, GitHub ve yeni araçlar öğrenme
--  Temel Seviye LLM Eğitimi 
+- Yapay Zeka İle Oyun Modlama (Lua / SuperBLT / Modmanager Tipi)
+- Yapay Zeka İle Oyunlarda Performans ve FPS optimizasyonu
+- Temel Seviye LLM Eğitimi
+/ENG
+## What I Work On 
+- Game Modding With AI (Lua / SuperBLT / Modmanagers )
+- Performance And FPS Optimization On Games With AI 
+- Beginner Level LLM Training
