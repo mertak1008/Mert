@@ -1,7 +1,8 @@
 
 # Merhaba, ben Mert
-
-Şuanda AI Oyun modlama, performans optimizasyonu ve küçük yazılım araçları üzerine çalışıyorum. ileride ki hedefim otomotiv sektöründe kendimi geliştirmek
+## - Bursa Uludağ Üniversitesi 1. Sınıf Bilgisayar Mühendisliği Öğrencisiyim.
+-Şuanda AI Oyun modlama, performans optimizasyonu ve küçük yazılım araçları üzerine çalışıyorum. ileride ki hedefim otomotiv sektöründe kendimi geliştirmek
+-Bu yolda ilk hedefim basit anlatıcı ve öğretici simülasyon geliştirmek. bunun üstünde çalışıyorum 
 
 ## /TR/ Üzerinde Çalıştığım Alanlar
 - Yapay Zeka İle Oyun Modlama (Lua / SuperBLT / Modmanager Tipi)
